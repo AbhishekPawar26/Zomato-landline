@@ -1,0 +1,397 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zomato - Discover the Best Food</title>
+
+    <meta name="description"
+        content="Discover restaurants, order food online and explore the best dining experiences with Zomato.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= PHASE 1: HERO SECTION ================= -->
+
+    <header class="hero">
+
+        <nav class="navbar container">
+
+            <div class="get-app">
+                <a href="#download">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    Get the App
+                </a>
+            </div>
+
+            <div class="nav-links">
+                <a href="#collections">Investor Relations</a>
+                <a href="#explore">Add Restaurants</a>
+                <a href="#">Log in</a>
+                <a href="#">Sign up</a>
+            </div>
+
+        </nav>
+
+        <div class="hero-content">
+
+            <h1 class="logo">zomato</h1>
+
+            <h2>
+                Discover the best food & drinks in your city
+            </h2>
+
+            <div class="search-box">
+
+                <div class="location-box">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <select aria-label="Select location">
+                        <option value="">Select Location</option>
+                        <option>Bangalore</option>
+                        <option>Pune</option>
+                        <option>Mumbai</option>
+                        <option>Delhi</option>
+                        <option>Hyderabad</option>
+                    </select>
+
+                </div>
+
+                <span class="divider"></span>
+
+                <div class="search-input">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="text"
+                        placeholder="Search for restaurant, cuisine or dish">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- ================= PHASE 2: SERVICE CARDS ================= -->
+
+        <section class="services">
+
+            <div class="service-card">
+
+                <img src="Images/order-online.jpg"
+                    alt="Online food ordering">
+
+                <div class="service-info">
+                    <h3>Order Online</h3>
+                    <p>Stay home and order your doorstep food.</p>
+                </div>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <img src="Images/dining.jpg"
+                    alt="Restaurant dining">
+
+                <div class="service-info">
+                    <h3>Dining</h3>
+                    <p>Explore the best restaurants near you.</p>
+                </div>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <img src="Images/nightlife.jpg"
+                    alt="Nightlife">
+
+                <div class="service-info">
+                    <h3>Nightlife</h3>
+                    <p>Discover exciting nightlife places.</p>
+                </div>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <img src="Images/takeaway.jpg"
+                    alt="Food takeaway">
+
+                <div class="service-info">
+                    <h3>Takeaway</h3>
+                    <p>Pick up your favourite food.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PHASE 3: COLLECTIONS ================= -->
+
+        <section class="collections" id="collections">
+
+            <div class="section-heading">
+
+                <h2>Collections</h2>
+
+                <p>
+                    Explore curated lists of top restaurants,
+                    cafes and experiences.
+                </p>
+
+            </div>
+
+
+            <div class="collection-container">
+
+                <div class="collection-card collection-one">
+
+                    <div class="collection-overlay">
+                        <h3>Trending This Week</h3>
+                        <p>Explore popular restaurants →</p>
+                    </div>
+
+                </div>
+
+
+                <div class="collection-card collection-two">
+
+                    <div class="collection-overlay">
+                        <h3>Best Rooftop Places</h3>
+                        <p>Discover amazing views →</p>
+                    </div>
+
+                </div>
+
+
+                <div class="collection-card collection-three">
+
+                    <div class="collection-overlay">
+                        <h3>Newly Opened</h3>
+                        <p>Explore new restaurants →</p>
+                    </div>
+
+                </div>
+
+
+                <div class="collection-card collection-four">
+
+                    <div class="collection-overlay">
+                        <h3>Best Cafes</h3>
+                        <p>Explore beautiful cafes →</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PHASE 4: GET THE APP ================= -->
+
+        <section class="app-section" id="download">
+
+            <div class="app-image">
+
+                <img src="Images/mobile.png"
+                    alt="Zomato mobile application">
+
+            </div>
+
+
+            <div class="app-content">
+
+                <h2>Get the Zomato App</h2>
+
+                <p>
+                    We will send you a link, open it on your phone
+                    to download the app.
+                </p>
+
+
+                <form class="download-form">
+
+                    <div class="radio-group">
+
+                        <label>
+                            <input type="radio"
+                                name="contact-type"
+                                value="email"
+                                checked>
+                            Email
+                        </label>
+
+                        <label>
+                            <input type="radio"
+                                name="contact-type"
+                                value="phone">
+                            Phone
+                        </label>
+
+                    </div>
+
+
+                    <div class="email-input">
+
+                        <input type="email"
+                            placeholder="Enter your email"
+                            aria-label="Enter your email">
+
+                        <button type="button">
+                            Share App Link
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <p class="download-text">
+                    Download app from
+                </p>
+
+
+                <div class="store-buttons">
+
+                    <a href="#">
+                        <img src="Images/playstore.png"
+                            alt="Get it on Google Play">
+                    </a>
+
+                    <a href="#">
+                        <img src="Images/appstore.png"
+                            alt="Download on App Store">
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PHASE 5: EXPLORE OPTIONS ================= -->
+
+        <section class="explore" id="explore">
+
+            <h2>Explore Options Near Me</h2>
+
+
+            <div class="explore-dropdowns">
+
+                <select aria-label="Popular cuisines">
+                    <option>Popular Cuisines Near Me</option>
+                    <option>North Indian</option>
+                    <option>South Indian</option>
+                    <option>Chinese</option>
+                    <option>Italian</option>
+                    <option>Mexican</option>
+                    <option>Fast Food</option>
+                </select>
+
+
+                <select aria-label="Popular restaurants">
+                    <option>Popular Restaurants Near Me</option>
+                    <option>Pizza Restaurants</option>
+                    <option>Burger Restaurants</option>
+                    <option>Indian Restaurants</option>
+                    <option>Cafe Restaurants</option>
+                </select>
+
+
+                <select aria-label="Popular cities">
+                    <option>Popular Cities</option>
+                    <option>Bangalore</option>
+                    <option>Pune</option>
+                    <option>Mumbai</option>
+                    <option>Delhi</option>
+                    <option>Chennai</option>
+                </select>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= PHASE 6: FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <h2>zomato</h2>
+
+            <p>
+                Explore restaurants, discover food and enjoy
+                amazing dining experiences.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+
+            </div>
+
+            <div class="social-icons">
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+            </div>
+
+            <hr>
+
+            <p class="copyright">
+                © 2026 Zomato Clone. Created for educational purposes.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
+```
